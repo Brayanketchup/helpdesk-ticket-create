@@ -1,0 +1,8 @@
+# Your own settings (may hold a token)
+config.json
+
+# Local record of created tickets
+created_tickets.log
+
+__pycache__/
+*.pyc

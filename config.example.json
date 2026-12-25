@@ -1,0 +1,39 @@
+{
+  "base_url": "https://helpdesk.example.com/api",
+  "token": "",
+  "headers": {},
+  "user_id": "",
+  "user_name": "",
+  "limits": {
+    "title_min": 15,
+    "title_max": 80,
+    "note_min": 25,
+    "max_file_mb": 5,
+    "file_types": ["image/", "audio/", "video/", "application/pdf"]
+  },
+  "endpoints": {
+    "lists": "/tickets/lists",
+    "create": "/tickets",
+    "detail": "/tickets/{ticket}"
+  },
+  "fields": {
+    "title": "title",
+    "note": "body",
+    "department": "department",
+    "type": "type",
+    "source": "source",
+    "record_type": "record_type",
+    "record_id": "record_id",
+    "user_id": "author_id",
+    "user_name": "author",
+    "files": "attachments"
+  },
+  "response": {
+    "id": "id",
+    "departments": "departments",
+    "types": "types",
+    "note": "body",
+    "files": "attachments",
+    "file_name": "name"
+  }
+}
